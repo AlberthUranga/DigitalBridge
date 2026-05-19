@@ -1,0 +1,352 @@
+/* =========================
+   ROOT VARIABLES
+========================= */
+:root {
+    --primary-dark: #1a2b3e;
+    --secondary-blue: #2c5f8a;
+    --accent-teal: #4a9ba8;
+    --light-bg: #f8fafc;
+    --text-gray: #334155;
+    --success-green: #2e7d64;
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* =========================
+   GLOBAL
+========================= */
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-gray);
+    background-color: white;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    color: var(--primary-dark);
+}
+
+section {
+    scroll-margin-top: 85px;
+}
+
+/* =========================
+   NAVBAR & ACTIVE LINK
+========================= */
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 1.8rem;
+    letter-spacing: -0.5px;
+    color: var(--primary-dark) !important;
+}
+
+.navbar-brand span {
+    color: var(--accent-teal);
+}
+
+.nav-link {
+    font-weight: 500;
+    color: var(--text-gray) !important;
+    transition: var(--transition-smooth);
+    position: relative;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+    color: var(--accent-teal) !important;
+}
+
+.nav-link.active {
+    color: var(--accent-teal) !important;
+}
+
+.nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: var(--accent-teal);
+    border-radius: 2px;
+}
+
+/* =========================
+   HERO
+========================= */
+.hero-section {
+    background: linear-gradient(135deg, #f0f9ff 0%, #e2f1f8 100%);
+    padding: 5rem 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* =========================
+   TITLES
+========================= */
+.section-title {
+    position: relative;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 3px solid var(--accent-teal);
+    display: inline-block;
+}
+
+/* =========================
+   CARDS
+========================= */
+.card-hover {
+    transition: var(--transition-smooth);
+    border: 1px solid #eef2f6;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    height: 100%;
+    border-radius: 1rem;
+}
+
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 25px -12px rgba(0, 0, 0, 0.1);
+    border-color: var(--accent-teal);
+}
+
+.card-body img.rounded-circle {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border: 3px solid #e2f1f8;
+    display: inline-block;
+}
+
+/* =========================
+   ETHICAL ISSUE BOX
+========================= */
+.ethical-issue-bg {
+    background-color: var(--light-bg);
+    border-left: 5px solid var(--accent-teal);
+    transition: var(--transition-smooth);
+}
+
+.ethical-issue-bg img {
+    max-height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* =========================
+   SOLUTION CARDS (New style matching student articles)
+========================= */
+.solution-card {
+    background-color: #ffffff;
+    border: 1px solid #eef2f6;
+    border-radius: 1rem;
+    transition: var(--transition-smooth);
+    overflow: hidden;
+}
+
+.solution-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px -12px rgba(0, 0, 0, 0.1);
+    border-color: var(--accent-teal);
+}
+
+.solution-icon {
+    text-align: center;
+    padding: 1rem 0;
+}
+
+.solution-card .card-title {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+    text-align: center;
+}
+
+.solution-card .card-text {
+    font-size: 0.9rem;
+    color: var(--text-gray);
+    text-align: center;
+}
+
+.solution-card .btn {
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+    border-radius: 50px;
+    padding: 0.5rem 1.25rem;
+}
+
+/* =========================
+   STUDENT ARTICLES
+========================= */
+.student-article {
+    background-color: #ffffff;
+    border: 1px solid #eef2f6;
+    border-radius: 1rem;
+    transition: var(--transition-smooth);
+}
+
+.student-article:hover {
+    background-color: #fefce8;
+    border-color: #fde047;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+}
+
+/* =========================
+   PODCAST SECTION
+========================= */
+.podcast-card {
+    background: linear-gradient(145deg, #1e293b, #0f172a);
+    color: white;
+    border-radius: 24px;
+}
+
+.podcast-card h1, .podcast-card h2, .podcast-card h3,
+.podcast-card h4, .podcast-card p, .podcast-card strong {
+    color: white !important;
+}
+
+.podcast-card img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border: 4px solid rgba(255, 255, 255, 0.1);
+}
+
+.btn-podcast {
+    background-color: var(--accent-teal);
+    border: none;
+    padding: 12px 28px;
+    font-weight: 600;
+    color: white;
+    transition: var(--transition-smooth);
+    border-radius: 50px;
+}
+
+.btn-podcast:hover {
+    background-color: #3a7b86;
+    color: white;
+    transform: translateY(-2px);
+}
+
+audio {
+    border-radius: 30px;
+    background-color: #f1f5f9;
+}
+
+/* =========================
+   TRANSCRIPT MODAL STYLES
+========================= */
+.transcript-body {
+    background-color: #f9fafb;
+}
+
+.transcript-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.transcript-speaker {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.transcript-speaker:last-of-type {
+    border-bottom: none;
+}
+
+.speaker-name {
+    font-weight: 700;
+    color: var(--accent-teal);
+    font-size: 1.1rem;
+    display: inline-block;
+    margin-bottom: 0.5rem;
+    font-family: 'Playfair Display', serif;
+}
+
+.transcript-speaker p {
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+    color: #334155;
+}
+
+.transcript-speaker p strong {
+    color: var(--primary-dark);
+}
+
+.transcript-conclusion {
+    border-radius: 12px;
+    border-left: 4px solid var(--accent-teal);
+}
+
+/* =========================
+   REFERENCES & FOOTER
+========================= */
+.reference-list {
+    font-size: 0.9rem;
+    background-color: var(--light-bg);
+    padding: 2rem;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+}
+
+.reference-list li {
+    margin-bottom: 0.75rem;
+    line-height: 1.5;
+}
+
+footer {
+    background-color: var(--primary-dark);
+    color: #cbd5e1;
+    border-top: 4px solid var(--secondary-blue);
+}
+
+footer p {
+    margin-bottom: 0.4rem;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.btn-outline-success:hover,
+.btn-outline-info:hover,
+.btn-outline-warning:hover {
+    transform: translateY(-1px);
+}
+
+.btn-dark {
+    background-color: var(--primary-dark);
+    border: none;
+    transition: var(--transition-smooth);
+}
+
+.btn-dark:hover {
+    background-color: var(--secondary-blue);
+    transform: translateY(-2px);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 1.75rem;
+    }
+    
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    
+    .podcast-card {
+        padding: 1.5rem !important;
+    }
+    
+    .speaker-name {
+        font-size: 1rem;
+    }
+    
+    .transcript-speaker p {
+        font-size: 0.9rem;
+    }
+}
